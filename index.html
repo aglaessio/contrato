@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTRATO DE ACORDO SOCIETÁRIO E OPERACIONAL</title>
+    <style>
+        /* Reset e estilos base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #222;
+            line-height: 1.5;
+            font-size: 14px;
+            padding: 20px;
+        }
+        
+        /* Contêiner principal */
+        .documento-contrato {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 60px 50px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        
+        /* Cabeçalho */
+        .cabecalho-contrato {
+            text-align: center;
+            margin-bottom: 50px;
+            border-bottom: 3px solid #222;
+            padding-bottom: 20px;
+        }
+        
+        .titulo-principal {
+            font-size: 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+        
+        .subtitulo {
+            font-size: 14px;
+            font-style: italic;
+            margin-top: 10px;
+        }
+        
+        /* Identificação das Partes */
+        .identificacao-partes {
+            margin-bottom: 40px;
+        }
+        
+        .titulo-secao {
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 30px 0 15px 0;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #ccc;
+        }
+        
+        .parte-contrato {
+            margin-bottom: 20px;
+        }
+        
+        .nome-parte {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .detalhes-parte {
+            margin-left: 20px;
+            text-align: justify;
+        }
+        
+        /* Cláusulas */
+        .clausula {
+            margin-bottom: 25px;
+            page-break-inside: avoid;
+        }
+        
+        .titulo-clausula {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        
+        .conteudo-clausula {
+            text-align: justify;
+            margin-bottom: 10px;
+        }
+        
+        /* Listas com numeração romana */
+        .lista-romana {
+            list-style-type: upper-roman;
+            margin: 15px 0 15px 40px;
+        }
+        
+        .lista-romana li {
+            margin-bottom: 10px;
+            text-align: justify;
+            padding-left: 5px;
+        }
+        
+        /* Lista padrão */
+        .lista-padrao {
+            margin: 15px 0 15px 40px;
+        }
+        
+        .lista-padrao li {
+            margin-bottom: 8px;
+            text-align: justify;
+        }
+        
+        /* Assinaturas */
+        .area-assinaturas {
+            margin-top: 100px;
+            padding-top: 30px;
+            border-top: 1px solid #222;
+        }
+        
+        .linha-assinaturas {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-top: 60px;
+        }
+        
+        .bloco-assinatura {
+            width: 30%;
+            min-width: 200px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .linha-assinatura {
+            border-top: 1px solid #222;
+            width: 100%;
+            margin: 50px 0 10px 0;
+        }
+        
+        /* Recuos específicos */
+        .recuo {
+            margin-left: 20px;
+            margin-bottom: 10px;
+        }
+        
+        .recuo-duplo {
+            margin-left: 40px;
+            margin-bottom: 10px;
+        }
+        
+        /* Responsividade */
+        @media (max-width: 900px) {
+            .documento-contrato {
+                padding: 40px 30px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .documento-contrato {
+                padding: 30px 20px;
+            }
+            
+            .linha-assinaturas {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .bloco-assinatura {
+                width: 80%;
+                margin-bottom: 50px;
+            }
+            
+            .lista-romana,
+            .lista-padrao {
+                margin-left: 20px;
+            }
+            
+            .titulo-principal {
+                font-size: 18px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+            
+            .documento-contrato {
+                padding: 20px 15px;
+            }
+            
+            .titulo-principal {
+                font-size: 16px;
+            }
+            
+            .titulo-clausula,
+            .titulo-secao {
+                font-size: 14px;
+            }
+        }
+        
+        /* Controles */
+        .controles {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .botao {
+            padding: 10px 20px;
+            background: #333;
+            color: white;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background 0.3s;
+        }
+        
+        .botao:hover {
+            background: #555;
+        }
+        
+        /* Modo impressão */
+        @media print {
+            .controles {
+                display: none;
+            }
+            
+            body {
+                background: white;
+                padding: 0;
+                font-size: 12pt;
+            }
+            
+            .documento-contrato {
+                box-shadow: none;
+                padding: 0;
+                max-width: 100%;
+            }
+            
+            .linha-assinatura {
+                margin-top: 70px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="controles">
+        <button class="botao" onclick="window.print()">IMPRIMIR CONTRATO</button>
+        <button class="botao" onclick="alternarModoLeitura()">MODO LEITURA</button>
+        <button class="botao" onclick="aumentarFonte()">A +</button>
+        <button class="botao" onclick="diminuirFonte()">A -</button>
+    </div>
+    
+    <div class="documento-contrato" id="documento">
+        <div class="cabecalho-contrato">
+            <h1 class="titulo-principal">CONTRATO DE ACORDO SOCIETÁRIO E OPERACIONAL</h1>
+            <p class="subtitulo">Entre as partes abaixo identificadas</p>
+        </div>
+        
+        <div class="identificacao-partes">
+            <h2 class="titulo-secao">1. PARTES</h2>
+            
+            <div class="parte-contrato">
+                <p class="nome-parte">1.1. Titular do MEI (Primeira Parte):</p>
+                <p class="detalhes-parte">Rossi Neves, brasileira, residente em Curitiba – PR, futura titular do Microempreendedor Individual (MEI) a ser registrado, no setor de serviços de redes e tecnologia.</p>
+            </div>
+            
+            <div class="parte-contrato">
+                <p class="nome-parte">1.2. Sócio 1 (Segunda Parte):</p>
+                <p class="detalhes-parte">Aglaessio Reis, brasileiro, residente em Curitiba – PR.</p>
+            </div>
+            
+            <div class="parte-contrato">
+                <p class="nome-parte">1.3. Sócio 2 (Terceira Parte):</p>
+                <p class="detalhes-parte">Julio Cesar, brasileiro, residente em Curitiba – PR.</p>
+            </div>
+            
+            <p>As partes acima identificadas celebram o presente Contrato de Parceria Operacional e Cessão de Direitos, que se regerá pelas cláusulas a seguir.</p>
+        </div>
+        
+        <!-- CLÁUSULA PRIMEIRA -->
+        <div class="clausula">
+            <h2 class="titulo-clausula">CLÁUSULA PRIMEIRA – DO OBJETO</h2>
+            <p class="conteudo-clausula">O presente instrumento tem por objeto regular:</p>
+            <ol class="lista-romana">
+                <li>A estrutura societária interna entre a SEGUNDA PARTE e a TERCEIRA PARTE;</li>
+                <li>As regras de funcionamento, autonomia e responsabilidades operacionais;</li>
+                <li>A autorização concedida pela PRIMEIRA PARTE para o uso integral do CNPJ do MEI de sua titularidade;</li>
+                <li>As diretrizes de operação, investimentos, distribuição de resultados e organização da atividade empresarial.</li>
+            </ol>
+        </div>
+        
+        <!-- CLÁUSULA SEGUNDA -->
+        <div class="clausula">
+            <h2 class="titulo-clausula">CLÁUSULA SEGUNDA – DAS ATIVIDADES DA EMPRESA</h2>
+            <p class="conteudo-clausula">A empresa exercerá atividades de forma ampla nos seguintes segmentos, descritos de modo generalizado:</p>
+            <ul class="lista-padrao">
+                <li><strong>a)</strong> Serviços gerais de redes: instalação, manutenção, adequação e suporte de redes estruturadas e infraestrutura lógica;</li>
+                <li><strong>b)</strong> Segurança eletrônica: instalação, manutenção e suporte de sistemas de monitoramento, câmeras e dispositivos de vigilância;</li>
+                <li><strong>c)</strong> Informática e tecnologia: vendas online e presenciais de equipamentos; instalação, manutenção, formatação e suporte técnico;</li>
+                <li><strong>d)</strong> Infraestrutura de TI: montagem, organização, adequação e manutenção de infraestrutura para redes, sistemas e ambientes tecnológicos;</li>
+                <li><strong>e)</strong> Serviços gerais de elétrica: instalações, adequações e manutenção elétrica básica necessária aos serviços de tecnologia;</li>
+                <li><strong>f)</strong> Atividades complementares: todos os serviços auxiliares, relacionados ou necessários às atividades principais.</li>
+            </ul>
+        </div>
+        
+        <!-- CLÁUSULA TERCEIRA -->
+        <div class="clausula">
+            <h2 class="titulo-clausula">CLÁUSULA TERCEIRA – DA AUTONOMIA OPERACIONAL</h2>
+            <p class="conteudo-clausula">Ainda que o MEI esteja formalmente registrado em nome da PRIMEIRA PARTE, esta autoriza, de forma integral e irrevogável, para os fins deste contrato:</p>
+            <ol class="lista-romana">
+                <li>A utilização plena do CNPJ para todas as operações comerciais, fiscais e bancárias pertinentes ao objeto deste pacto;</li>
+                <li>Que a SEGUNDA PARTE e a TERCEIRA PARTE tenham total autonomia para administrar, executar serviços, negociar com clientes e fornecedores, movimentar valores financeiros e tomar todas as decisões necessárias ao funcionamento do empreendimento.</li>
+                <li>Fica estabelecido que a PRIMEIRA PARTE não terá qualquer função administrativa, operacional ou gerencial no negócio, limitando-se sua atuação à condição de titular formal do MEI.</li>
+            </ol>
+        </div>
+        
+        <!-- CLÁUSULA QUARTA -->
+        <div class="clausula">
+            <h2 class="titulo-clausula">CLÁUSULA QUARTA – DA DIVISÃO SOCIETÁRIA INTERNA</h2>
+            <p class="conteudo-clausula">A sociedade operacional entre a SEGUNDA PARTE e a TERCEIRA PARTE será regida pela seguinte participação:</p>
+            <ul class="lista-padrao">
+                <li>50% (cinquenta por cento) para AGLAESSIO REIS;</li>
+                <li>50% (cinquenta por cento) para JULIO CESAR.</li>
+            </ul>
+            <p class="conteudo-clausula">A titularidade formal do MEI pela PRIMEIRA PARTE não confere a esta qualquer participação societária, direito a lucros ou envolvimento nas deliberações.</p>
+        </div>
+        
+        <!-- CLÁUSULA QUINTA -->
+        <div class="clausula">
+            <h2 class="titulo-clausula">CLÁUSULA QUINTA – DA DISTRIBUIÇÃO DE LUCROS</h2>
+            <p class="conteudo-clausula"><strong>5.1.</strong> Após a dedução de todos os custos, despesas operacionais e impostos, o lucro líquido mensal ou periódico será inicialmente dividido em partes iguais, sendo:</p>
+            <ul class="lista-padrao">
+                <li>50% (cinquenta por cento) para JULIO CESAR;</li>
+                <li>50% (cinquenta por cento) para AGLAESSIO REIS.</li>
+            </ul>
+            
+            <p class="conteudo-clausula"><strong>5.2.</strong> Da parcela individual de cada sócio operacional, será deduzido o percentual de 10% (dez por cento), o qual será destinado ao "Fundo da Empresa", totalizando uma reserva correspondente a 20% (vinte por cento) do lucro líquido total.</p>
+            
+            <p class="conteudo-clausula"><strong>5.3.</strong> Adicionalmente, e por período determinado de 12 (doze) meses contados da data de início das operações, AGLAESSIO REIS cederá, de sua parcela individual, mais 10% (dez por cento), também destinados ao Fundo da Empresa.</p>
+            
+            <p class="conteudo-clausula"><strong>5.4.</strong> Durante o período supracitado de 12 meses, a distribuição efetiva será:</p>
+            <ul class="lista-padrao">
+                <li>JULIO CESAR: receberá sua parcela deduzidos apenas os 10% referentes ao Fundo;</li>
+                <li>AGLAESSIO REIS: receberá sua parcela deduzidos os 10% do Fundo e os 10% adicionais.</li>
+            </ul>
+            
+            <p class="conteudo-clausula"><strong>5.5.</strong> Findo o período de 12 meses, os percentuais de participação nos lucros retornarão automaticamente ao disposto no item 5.1. desta cláusula.</p>
+            
+            <p class="conteudo-clausula"><strong>5.6.</strong> O montante total correspondente à contribuição adicional de 10% realizada por AGLAESSIO REIS ao longo dos 12 meses será formalmente reconhecido e registrado como investimento oficial deste sócio na empresa.</p>
+            
+            <p class="conteudo-clausula"><strong>5.7.</strong> O "Fundo da Empresa" será utilizado exclusivamente para: expansão das atividades, aquisição de equipamentos, capital de giro, marketing, constituição de reservas financeiras e demais necessidades operacionais conjuntas, mediante decisão conjunta dos sócios operacionais.</p>
+        </div>
+        
+        <!-- CLÁUSULA SEXTA -->
+        <div class="clausula">
+            <h2 class="titulo-clausula">CLÁUSULA SEXTA – DOS INVESTIMENTOS</h2>
+            <p class="conteudo-clausula">São considerados investimentos no empreendimento:</p>
+            <ol class="lista-romana">
+                <li>Recursos financeiros aportados;</li>
+                <li>Equipamentos adquiridos;</li>
+                <li>Ferramentas, máquinas, materiais e estruturas permanentes;</li>
+                <li>Qualquer outro aporte de bens ou direitos destinado ao crescimento, estabilidade ou operação da empresa.</li>
+            </ol>
+            <p class="conteudo-clausula">Todos os investimentos deverão ser documentalmente registrados e formalmente reconhecidos por ambos os sócios operacionais, para fins de apuração patrimonial.</p>
+        </div>
+        
+        <!-- CLÁUSULA SÉTIMA -->
+        <div class="clausula">
+            <h2 class="titulo-clausula">CLÁUSULA SÉTIMA – DAS RESPONSABILIDADES DAS PARTES OPERACIONAIS</h2>
+            <p class="conteudo-clausula">AGLAESSIO REIS e JULIO CESAR possuem responsabilidades conjuntas e solidárias na gestão, incluindo, mas não se limitando a:</p>
+            <ol class="lista-romana">
+                <li>Administração e tomada de decisões;</li>
+                <li>Execução e supervisão dos serviços contratados;</li>
+                <li>Controle financeiro interno;</li>
+                <li>Gestão de contratos, clientes e fornecedores;</li>
+                <li>Planejamento estratégico e expansão.</li>
+            </ol>
+            <p class="conteudo-clausula">As Partes operacionais obrigam-se a manter total transparência e comunicação contínua sobre todos os assuntos relevantes ao negócio.</p>
+        </div>
+        
+        <!-- CLÁUSULA OITAVA -->
+        <div class="clausula">
+            <h2 class="titulo-clausula">CLÁUSULA OITAVA – DA CONTA BANCÁRIA</h2>
+            <p class="conteudo-clausula">Será aberta conta corrente jurídica vinculada ao CNPJ do MEI.</p>
+            <p class="conteudo-clausula">O acesso e a movimentação da conta serão de responsabilidade exclusiva da SEGUNDA PARTE e da TERCEIRA PARTE, que poderão, isolada ou conjuntamente, conforme combinação interna:</p>
+            <ol class="lista-romana">
+                <li>Realizar movimentações financeiras;</li>
+                <li>Efetuar pagamentos e recebimentos;</li>
+                <li>Emitir cobranças;</li>
+                <li>Exercer o controle geral da conta.</li>
+            </ol>
+            <p class="conteudo-clausula">A PRIMEIRA PARTE não terá qualquer acesso, ingerência ou envolvimento na movimentação financeira da empresa.</p>
+        </div>
+        
+        <!-- CLÁUSULA NONA -->
+        <div class="clausula">
+            <h2 class="titulo-clausula">CLÁUSULA NONA – DA MIGRAÇÃO PARA ME-LTDA</h2>
+            <p class="conteudo-clausula">Quando as circunstâncias econômico-financeiras assim exigirem, o MEI será migrado para uma Sociedade Empresária Limitada (ME-LTDA), cuja composição societária oficial será:</p>
+            <ul class="lista-padrao">
+                <li>50% (cinquenta por cento) das quotas para AGLAESSIO REIS;</li>
+                <li>50% (cinquenta por cento) das quotas para JULIO CESAR.</li>
+            </ul>
+            <p class="conteudo-clausula">A PRIMEIRA PARTE não participará da nova estrutura societária, salvo expressa, formal e conjunta deliberação em contrário pelos sócios operacionais.</p>
+        </div>
+        
+        <!-- CLÁUSULA DÉCIMA -->
+        <div class="clausula">
+            <h2 class="titulo-clausula">CLÁUSULA DÉCIMA – DO SIGILO E CONFIDENCIALIDADE</h2>
+            <p class="conteudo-clausula">As Partes obrigam-se a manter caráter estritamente confidencial sobre todas as informações relacionadas ao negócio, inclusive, mas não se limitando a:</p>
+            <ol class="lista-romana">
+                <li>Dados financeiros, balanços e demonstrações contábeis;</li>
+                <li>Estratégias comerciais, métodos de trabalho e processos internos;</li>
+                <li>Cadastro e informações de clientes e fornecedores.</li>
+            </ol>
+            <p class="conteudo-clausula">A obrigação de confidencialidade permanece vigente mesmo após o eventual desligamento ou rescisão do presente contrato.</p>
+        </div>
+        
+        <!-- CLÁUSULA DÉCIMA PRIMEIRA -->
+        <div class="clausula">
+            <h2 class="titulo-clausula">CLÁUSULA DÉCIMA PRIMEIRA – DA RESCISÃO</h2>
+            <p class="conteudo-clausula">Em caso de saída de um dos sócios operacionais, será observado o seguinte procedimento:</p>
+            <ol class="lista-romana">
+                <li>Será apurado o valor proporcional da participação do sócio desligado, com base no patrimônio líquido, caixa, bens, carteira de clientes e investimentos registrados;</li>
+                <li>O sócio remanescente terá prioridade para dar continuidade à exploração da atividade empresarial;</li>
+                <li>A rescisão deverá ser formalizada por Termo de Rescisão e Acerto de Contas, assinado por todas as Partes.</li>
+            </ol>
+        </div>
+        
+        <!-- CLÁUSULA DÉCIMA SEGUNDA -->
+        <div class="clausula">
+            <h2 class="titulo-clausula">CLÁUSULA DÉCIMA SEGUNDA – DA VIGÊNCIA</h2>
+            <p class="conteudo-clausula">O presente contrato entra em vigor na data de sua assinatura, vigorando por prazo indeterminado.</p>
+        </div>
+        
+        <!-- CLÁUSULA DÉCIMA TERCEIRA -->
+        <div class="clausula">
+            <h2 class="titulo-clausula">CLÁUSULA DÉCIMA TERCEIRA – DO FORO</h2>
+            <p class="conteudo-clausula">Para dirimir quaisquer controvérsias oriundas deste contrato, as Partes elegem o foro da Comarca de Curitiba, Estado do Paraná, com expressa renúncia a qualquer outro, por mais privilegiado que seja.</p>
+        </div>
+        
+        <!-- Área de Assinaturas -->
+        <div class="area-assinaturas">
+            <p class="conteudo-clausula" style="text-align: center;">E, por estarem assim justos e acertados, as Partes assinam o presente instrumento em três vias de igual teor e forma, na presença das testemunhas abaixo.</p>
+            
+            <p style="text-align: center; margin-top: 30px;">Curitiba, ____ de _______________ de 20__.</p>
+            
+            <div class="linha-assinaturas">
+                <div class="bloco-assinatura">
+                    <div class="linha-assinatura"></div>
+                    <p>AGLAESSIO REIS – SEGUNDA PARTE</p>
+                    <p>CPF: _________________________</p>
+                </div>
+                
+                <div class="bloco-assinatura">
+                    <div class="linha-assinatura"></div>
+                    <p>JULIO CESAR – TERCEIRA PARTE</p>
+                    <p>CPF: _________________________</p>
+                </div>
+                
+                <div class="bloco-assinatura">
+                    <div class="linha-assinatura"></div>
+                    <p>ROSSI NEVES – PRIMEIRA PARTE (Titular do MEI)</p>
+                    <p>CPF: _________________________</p>
+                </div>
+            </div>
+            
+            <div style="margin-top: 50px;">
+                <p style="text-align: center; margin-bottom: 20px;"><strong>TESTEMUNHAS:</strong></p>
+                
+                <div class="linha-assinaturas">
+                    <div class="bloco-assinatura">
+                        <div class="linha-assinatura"></div>
+                        <p>Nome: _________________________</p>
+                        <p>CPF: _________________________</p>
+                    </div>
+                    
+                    <div class="bloco-assinatura">
+                        <div class="linha-assinatura"></div>
+                        <p>Nome: _________________________</p>
+                        <p>CPF: _________________________</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Controle de fonte
+        let tamanhoFonte = 14;
+        
+        function aumentarFonte() {
+            tamanhoFonte += 1;
+            document.body.style.fontSize = tamanhoFonte + 'px';
+            localStorage.setItem('tamanhoFonteContrato', tamanhoFonte);
+        }
+        
+        function diminuirFonte() {
+            if (tamanhoFonte > 10) {
+                tamanhoFonte -= 1;
+                document.body.style.fontSize = tamanhoFonte + 'px';
+                localStorage.setItem('tamanhoFonteContrato', tamanhoFonte);
+            }
+        }
+        
+        // Modo leitura
+        function alternarModoLeitura() {
+            const body = document.body;
+            const documento = document.getElementById('documento');
+            
+            if (body.style.backgroundColor === 'rgb(245, 235, 220)') {
+                // Voltar ao modo normal
+                body.style.backgroundColor = '#f5f5f5';
+                body.style.color = '#222';
+                documento.style.backgroundColor = 'white';
+                documento.style.boxShadow = '0 0 20px rgba(0,0,0,0.1)';
+            } else {
+                // Ativar modo leitura
+                body.style.backgroundColor = '#f5ebdc';
+                body.style.color = '#333';
+                documento.style.backgroundColor = '#fffaf0';
+                documento.style.boxShadow = '0 0 25px rgba(0,0,0,0.15)';
+            }
+        }
+        
+        // Carregar preferências
+        document.addEventListener('DOMContentLoaded', function() {
+            const fonteSalva = localStorage.getItem('tamanhoFonteContrato');
+            if (fonteSalva) {
+                tamanhoFonte = parseInt(fonteSalva);
+                document.body.style.fontSize = tamanhoFonte + 'px';
+            }
+            
+            // Configurar impressão
+            window.addEventListener('beforeprint', function() {
+                // Inserir data atual
+                const hoje = new Date();
+                const dia = hoje.getDate().toString().padStart(2, '0');
+                const meses = [
+                    'janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho',
+                    'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'
+                ];
+                const mes = meses[hoje.getMonth()];
+                const ano = hoje.getFullYear();
+                
+                const elementosData = document.querySelectorAll('p');
+                elementosData.forEach(elemento => {
+                    if (elemento.textContent.includes('Curitiba, ____')) {
+                        elemento.textContent = `Curitiba, ${dia} de ${mes} de ${ano}.`;
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
